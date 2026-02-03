@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+  .card-base {
+    @apply p-6 rounded-xl cursor-pointer border transition-all duration-300;
+    background-color: white;
+  }
+
+  
+  .card-active {
+    background-color: #fff9db; /* soft light yellow */
+    border-color: #facc15; /* yellow-400 */
+    box-shadow: 0 14px 35px rgba(250, 204, 21, 0.45);
+    transform: translateY(-6px) scale(1.05);
+  }
+
+ 
+  .card-inactive {
+    background-color: white;
+    border-color: #e5e7eb;
+  }
+
+  .card-inactive:hover {
+    box-shadow: 0 10px 25px rgba(99, 102, 241, 0.25);
+    transform: translateY(-4px);
+  }
+}
+
+
+body {
+  background: radial-gradient(
+    circle at top,
+    rgba(250, 204, 21, 0.12),
+    transparent 60%
+  );
+}
+
+
+* {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

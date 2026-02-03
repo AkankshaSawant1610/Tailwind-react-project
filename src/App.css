@@ -1,0 +1,82 @@
+/* Root container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+* {
+  transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter, transform;
+}
+
+
+.logo:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 25px rgba(99, 102, 241, 0.6));
+}
+
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 30px rgba(34, 197, 94, 0.7));
+}
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.logo {
+  animation: float 4s ease-in-out infinite;
+}
+
+
+.card {
+  padding: 2em;
+  border-radius: 1rem;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+.card-active {
+  box-shadow: 0 0 0 2px #22c55e, 0 0 35px rgba(34, 197, 94, 0.6);
+  transform: translateY(-4px) scale(1.02);
+}
+
+
+.card-inactive:hover {
+  box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.4),
+    0 15px 30px rgba(99, 102, 241, 0.25);
+  transform: translateY(-3px);
+}
+
+
+.read-the-docs {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
